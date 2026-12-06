@@ -1,0 +1,14 @@
+langchain
+langchain-core
+langchain-community
+langchain-google-genai
+langchain-chroma
+chromadb
+python-dotenv
+pydantic
+pytest
+streamlit
+fastapi
+uvicorn
+# Optional pgvector: langchain-postgres, psycopg[binary], pgvector
+# Optional PDF: pypdf
